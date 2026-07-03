@@ -1,0 +1,26 @@
+name: My First Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  hello-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Hello
+        run: echo "Hello, GitHub Actions!"
+
+      - name: Print Date
+        run: date
+
+      - name: Show Current Directory
+        run: pwd
+
+      - name: List Files
+        run: ls -la
+
+      - name: Workflow Complete
+        run: echo "Workflow Finished Successfully!"
